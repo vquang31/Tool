@@ -1,0 +1,6 @@
+interface:
+  display_name: "Unity to Playable Studio"
+  short_description: "Extract a Unity game into a portable studio pack"
+  default_prompt: "Use $unity-to-playable-studio to port this Unity game into Playable Studio Kit."
+policy:
+  allow_implicit_invocation: true

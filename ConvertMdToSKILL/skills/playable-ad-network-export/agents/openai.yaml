@@ -1,0 +1,6 @@
+interface:
+  display_name: "Playable Ad Export"
+  short_description: "Package and verify playable ads across networks"
+  default_prompt: "Use $playable-ad-network-export to package and verify this playable for the requested networks."
+policy:
+  allow_implicit_invocation: true

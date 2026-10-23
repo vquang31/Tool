@@ -1,0 +1,6 @@
+interface:
+  display_name: "Three.js Procedural Animation"
+  short_description: "Build stable gait, IK, aim, and ragdoll motion"
+  default_prompt: "Use $threejs-procedural-character-anim to fix this character motion in the game pack."
+policy:
+  allow_implicit_invocation: true

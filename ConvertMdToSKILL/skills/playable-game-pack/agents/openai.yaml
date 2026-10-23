@@ -1,0 +1,6 @@
+interface:
+  display_name: "Playable Game Pack"
+  short_description: "Adapt any Three.js game to a portable studio pack"
+  default_prompt: "Use $playable-game-pack to add this game to the portable Playable Studio contract."
+policy:
+  allow_implicit_invocation: true

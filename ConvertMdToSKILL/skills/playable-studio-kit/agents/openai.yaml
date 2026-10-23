@@ -1,0 +1,6 @@
+interface:
+  display_name: "Playable Studio Kit"
+  short_description: "Scaffold a reusable editor and playable runtime"
+  default_prompt: "Use $playable-studio-kit to scaffold a portable studio for this game."
+policy:
+  allow_implicit_invocation: true
