@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools==75.8.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "change-link-tool"
+version = "0.2.0"
+description = "Safely inspect and edit Luna paid-network bundles."
+requires-python = ">=3.12,<3.13"
+dependencies = ["PySide6==6.8.2.1"]
+
+[project.optional-dependencies]
+dev = [
+  "mypy==1.15.0",
+  "PyInstaller==6.12.0",
+  "pytest==8.3.5",
+  "pytest-qt==4.4.0",
+  "ruff==0.9.10",
+]
+
+[project.scripts]
+change-link-tool = "change_link_tool.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-ra --strict-markers --strict-config"
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["src", "tests"]
+ignore_missing_imports = true
