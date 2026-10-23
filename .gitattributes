@@ -1,0 +1,17 @@
+* text=auto
+
+*.py text eol=lf
+*.ps1 text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.txt text eol=lf
+*.ipynb text eol=lf
+*.skill text eol=lf
+
+*.rar binary
+*.zip binary
+*.exe binary
+*.dll binary
+*.pyd binary
+*.mp3 binary
+*.ogg binary

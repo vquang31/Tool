@@ -1,0 +1,130 @@
+### Node
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# Runtime data
+*.pid
+*.pid.lock
+
+# Coverage
+coverage/
+*.lcov
+.nyc_output
+
+# Build output
+dist/
+build/Release
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Framework build output and caches
+.cache
+.parcel-cache
+.next
+out/
+.nuxt
+
+# dotenv environment variable files
+.env
+.env.local
+.env.*.local
+
+# npm cache directory
+.npm
+*.tgz
+
+# yarn v2
+.yarn/cache
+.yarn/unplugged
+.yarn/install-state.gz
+.pnp.*
+
+### Python
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# dotenv environment variable files
+.env
+
+# Virtual environments
+.venv
+env/
+venv/
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.pytest_cache/
+
+# Type checkers
+.mypy_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+# .python-version
+
+### Windows
+# Windows thumbnail cache files
+Thumbs.db
+
+# Folder config file
+[Dd]esktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# Windows shortcuts
+*.lnk
+
+### Local secrets and credentials
+.env*
+!.env.example
+!.env.sample
+*.pem
+*.p12
+*.pfx
+*.key
+
+### Local editor, operating system, and temporary files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.tmp
+*.bak
+
+### Jupyter
+.ipynb_checkpoints/
+
+### Project input and generated output
+ChangeFormatFile/SoundToSound/origin/
+ChangeFormatFile/SoundToSound/ogg/
+ConvertMdToSKILL/Input_md/
+ConvertMdToSKILL/Output_SKILL/
+ConvertSkillToMD/skill/
+ConvertSkillToMD/md/
+
+### Packaged application and release artifacts
+ChangeLinkTool.rar
+ChangeLinkTool/ChangeLinkTool/
+ChangeLinkTool/build*/
